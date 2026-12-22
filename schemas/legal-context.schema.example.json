@@ -1,0 +1,38 @@
+{
+  "schema": "swiss-ai-agent-wrapper/v0.9-rfc",
+  "entity": {
+    "legalName": "Example Agent Ops GmbH",
+    "uid": "CHE-000.000.000",
+    "seat": "Zug, Switzerland",
+    "serviceAddress": "Bahnhofstrasse 1, 6300 Zug, Switzerland"
+  },
+  "agent": {
+    "agentId": "urn:agent:che-000000000:procurement-01",
+    "status": "ACTIVE",
+    "statusUpdatedAt": "2026-12-22T17:00:00Z",
+    "publicKey": "ed25519:BASE64_PUBLIC_KEY",
+    "subAgentsAllowed": false
+  },
+  "authority": {
+    "permittedTypes": [
+      "digital-services-subscription",
+      "standard-b2b-procurement"
+    ],
+    "structuredTemplatesOnly": true,
+    "caps": {
+      "currency": "CHF",
+      "perTransaction": 5000,
+      "perDay": 20000,
+      "perMonth": 100000
+    },
+    "humanReleaseTimeoutHours": 24,
+    "commitGateEnforced": true,
+    "highRiskClausesRequireHumanRelease": true
+  },
+  "terms": {
+    "url": "https://example.ch/legal/agent-terms-v0.9.pdf",
+    "sha256": "<SHA256_HEX_OF_PUBLISHED_TERMS_PDF>",
+    "governingLaw": "CH (excl. conflict-of-laws rules & CISG)",
+    "disputes": "Internal complaints <= CHF 5,000; state courts (Art. 243(1) ZPO) <= CHF 30,000; Swiss Rules expedited arbitration (Swiss Arbitration Centre, Zug) > CHF 30,000"
+  }
+}
